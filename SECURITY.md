@@ -25,7 +25,7 @@ If you discover a security vulnerability within **Book2Skills**, please follow r
 
 Please report security issues privately via email or GitHub Security Advisories:
 
-- 📧 **Private Security Email**: `abdulrahman.helmadin@gmail.com`
+- 📧 **Private Security Email**: `contact@qutb.dev`
 - 🔐 **GitHub Advisory**: Submit via [GitHub Security Advisories](https://github.com/Abdulrahman0Khaled/BOOK2SKILLS/security/advisories/new)
 
 ### What to Include in Your Report

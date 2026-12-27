@@ -457,6 +457,8 @@ Comprehensive documentation, architecture guides, configuration parameters, and 
 
 We welcome contributions from developers, researchers, and open-source enthusiasts!
 
+For project inquiries and collaboration, email [contact@qutb.dev](mailto:contact@qutb.dev).
+
 Please review our community guides before submitting code:
 - 🤝 [Contributing Guidelines](CONTRIBUTING.md)
 - 📜 [Code of Conduct](CODE_OF_CONDUCT.md)

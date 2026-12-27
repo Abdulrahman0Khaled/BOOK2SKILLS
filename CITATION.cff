@@ -3,7 +3,7 @@ message: "If you use this software in your research, academic work, or productio
 authors:
   - family-names: "Khaled"
     given-names: "Abdulrahman"
-    email: "abdulrahman.helmadin@gmail.com"
+    email: "contact@qutb.dev"
 title: "Book2Skills: Autonomous Book-to-Hermes-Skill Conversion Pipeline for AI Systems"
 version: 1.0.0
 date-released: 2026-08-01
